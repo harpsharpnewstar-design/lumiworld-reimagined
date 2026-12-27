@@ -1,0 +1,11 @@
+{
+  "uid": "3bb240fd-f889-4429-9977-fb09c46fb976",
+  "id": "LumiworldReborn",
+  "name": "Lumiworld Reborn",
+  "version": "0.2.1",
+  "authors": [{ "name": "Lumiworld team" }],
+  "type": "mod",
+  "category": "Utilidade",
+  "summary": "Block shadows, god rays, ambient occlusion, bloom and heavy rain.",
+  "blVersion": 3
+}
